@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Verdouw Bouwplanning · AI-ondersteunde projectanalyse in 3D</title>
+<meta name="description" content="Beroepsproduct A van Jesse de Kogel: een rijdbare 3D-fabriekshal waarin je de AI-ondersteunde analyse van de montageplanning van afdeling Deuren zelf doorloopt.">
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="css/stijl.css">
+<script type="importmap">
+{ "imports": { "three": "./vendor/three/three.module.js", "three/addons/": "./vendor/three/addons/" } }
+</script>
+</head>
+<body>
+<canvas id="scene" aria-label="3D-fabriekshal met stations"></canvas>
+
+<div id="laden">Hal wordt opgebouwd…</div>
+<div id="geenwebgl" hidden>Deze browser kan geen 3D tonen. Open het verslag (PDF) voor de volledige analyse.</div>
+
+<!-- intro -->
+<section id="intro">
+  <div class="intro-kaart">
+    <p class="boventitel">Beroepsproduct A · AI-ondersteunde projectanalyse</p>
+    <h1>Verdouw Bouwplanning</h1>
+    <p class="sub">Hoe goed is de planningsdata van afdeling Deuren, waar ontstaan de fouten, en welke route naar de Bouwplanning-app werkt het best?</p>
+    <p>Stap in de deurenkar en rij door de hal. Elk van de <b>11 stations</b> is een hoofdstuk van mijn analyse, en bij elk station doe je zelf iets: een opdracht door het oude proces sturen, AI een vraag laten stellen aan 318 projecten, AI-uitkomsten controleren, de weging veranderen.</p>
+    <div class="toetsen">
+      <div class="pijlen"><span></span><kbd>↑</kbd><span></span><kbd>←</kbd><kbd>↓</kbd><kbd>→</kbd></div>
+      <ul>
+        <li><b>Pijltjes</b> rijden</li>
+        <li><b>Spatie</b> station bekijken of iets doen</li>
+        <li><b>Esc</b> verder rijden</li>
+        <li><b>T</b> spring naar het volgende station</li>
+      </ul>
+    </div>
+    <p class="aanraak"><b>Op telefoon of tablet:</b> rij met de pijlknoppen, tik op ● bij een station en op ✕ om verder te rijden. Op een laptop werkt het het mooist.</p>
+    <button id="startknop" class="knop">Start <span>Enter</span></button>
+    <p class="voet">Jesse de Kogel · HBO Procesmanagement · Essenzo Business School · Project- en Verandermanagement 2026-2027<br>
+    Gebouwd met AI (Claude); de inhoud en cijfers komen uit mijn eigen analyse. Alleen totalen, geen namen. <a href="verslag.pdf" target="_blank" rel="noopener">Verslag (PDF)</a></p>
+  </div>
+</section>
+
+<!-- HUD -->
+<header id="hud">
+  <div class="merk"><b>Verdouw Bouwplanning</b><span>AI-ondersteunde projectanalyse</span></div>
+  <nav id="stations" aria-label="Stations"></nav>
+  <div class="teller-blok">bezocht <b id="teller">0/11</b></div>
+  <div class="knoppen">
+    <button id="hulpknop" title="Besturing (H)">?</button>
+    <button id="geluidknop" title="Geluid aan/uit">♪</button>
+    <button id="lichtknop" title="Lichte weergave voor tragere computers">◐</button>
+    <a class="pdf" href="verslag.pdf" target="_blank" rel="noopener" title="Verslag als PDF">PDF</a>
+  </div>
+</header>
+<canvas id="kaart" width="300" height="96" aria-hidden="true"></canvas>
+<div id="prompt"></div>
+<div id="toast" role="status"></div>
+<div id="hulp"><b>Besturing</b><br>↑ ↓ ← → of WASD: rijden · Shift: sneller<br>Spatie: station bekijken / iets doen<br>Esc: terug naar rijden · T: volgend station<br>Klik op een nummer bovenin om erheen te springen.</div>
+
+<aside id="paneel" aria-live="polite">
+  <div class="kop"><span id="paneel-nr">1</span><h2 id="paneel-titel"></h2></div>
+  <div id="paneel-inhoud"></div>
+  <div class="voet"><span id="paneel-knoppen"></span><span class="esc">Esc: verder rijden</span></div>
+</aside>
+
+<div id="touch">
+  <div class="pad"><button data-k="op">▲</button><button data-k="links">◀</button><button data-k="neer">▼</button><button data-k="rechts">▶</button></div>
+  <div class="acties"><button data-k="actie" class="groot">●</button><button data-k="terug">✕</button></div>
+</div>
+
+<section id="einde" hidden>
+  <div class="intro-kaart">
+    <p class="boventitel">Eindoverzicht</p>
+    <h1>Wat de analyse laat zien</h1>
+    <ol class="conclusie">
+      <li><b>Het probleem zit in het proces, niet in de techniek.</b> Bij 96% van de projecten is de bron niet terug te vinden, de oorzaak van een verschuiving wordt nergens vastgelegd en 87 dubbelboekingen blijven in Excel onzichtbaar.</li>
+      <li><b>Een aanname uit mijn projectplan klopte niet.</b> De “ca. 40 verschuivingen in 5 weken” waren mijn eigen tests. Er komt een echte nulmeting.</li>
+      <li><b>AI telt snel, ik beoordeel.</b> Drie van de vijf bepalende uitkomsten moest ik bijstellen, waarvan één een echte AI-fout.</li>
+      <li><b>Voorkeur: richting B, gefaseerd invoeren</b> (46 van 55 punten). Het prototype gaat nu al op een ICT-server, zodat we kunnen opschonen en meten. Zes meetpunten met vooraf afgesproken grenzen bewaken de route naar 30-04-2027.</li>
+    </ol>
+    <p><a class="knop" href="verslag.pdf" target="_blank" rel="noopener">Lees het verslag (PDF)</a> <button id="eindeSluit" class="knop licht">Verder rijden</button></p>
+  </div>
+</section>
+
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
