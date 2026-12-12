@@ -1,0 +1,277 @@
+WEBVTT
+
+00:00:03.500 --> 00:00:06.994
+Elke werkdag gaan er deuren van Verdouw naar de bouw.
+
+00:00:07.164 --> 00:00:11.447
+Montageploegen hangen ze op, in huizen die bijna af zijn.
+
+00:00:11.617 --> 00:00:13.471
+Maar welke ploeg wanneer waar staat,
+
+00:00:13.521 --> 00:00:17.433
+dat staat in één Excel-bestand. Bij één planner.
+
+00:00:17.603 --> 00:00:21.561
+Toen die planner uitviel, kon niemand de planning overnemen.
+
+00:00:21.731 --> 00:00:24.574
+Daarom komt er een eigen Bouwplanning-app.
+
+00:00:24.744 --> 00:00:31.579
+Het doel: op 30 april 2027 wordt elke nieuwe opdracht in de app gepland,
+
+00:00:31.629 --> 00:00:35.436
+en is het Excel-planbord alleen nog om in te kijken.
+
+00:00:37.786 --> 00:00:41.791
+Maar vóór je overstapt, wil je weten waar je mee overstapt.
+
+00:00:41.961 --> 00:00:45.594
+Hoe goed is de planningsdata in het huidige Excel-proces?
+
+00:00:45.764 --> 00:00:48.003
+Waar ontstaan de grootste fouten?
+
+00:00:48.173 --> 00:00:53.525
+En welke invoeringsroute lost die knelpunten het best op, vóór 30 april?
+
+00:00:53.695 --> 00:00:56.896
+Het antwoord ondersteunt één concrete projectbeslissing:
+
+00:00:56.946 --> 00:00:59.743
+hoe en wanneer de afdeling overstapt.
+
+00:01:01.993 --> 00:01:04.836
+AI is hier geen doel, maar gereedschap.
+
+00:01:05.006 --> 00:01:10.180
+Per onderdeel is eerst afgewogen: is het herhaalbaar tel- of zoekwerk,
+
+00:01:10.230 --> 00:01:14.630
+is er kennis van de afdeling nodig, en gaat het over personen?
+
+00:01:14.800 --> 00:01:20.476
+Tellen, doorzoeken en patronen vinden in honderden regels: daar is AI sterk.
+
+00:01:20.646 --> 00:01:23.211
+Criteria op een rij zetten: deels.
+
+00:01:23.381 --> 00:01:28.825
+Controle, eindoordeel, en alles wat over personen gaat: dat blijft mensenwerk.
+
+00:01:30.875 --> 00:01:35.716
+Een opdracht komt binnen via een mail, een startgesprek of een uittrekstaat.
+
+00:01:35.886 --> 00:01:38.622
+De planner typt hem over in het Excel-planbord,
+
+00:01:38.672 --> 00:01:42.398
+en geeft een datum door aan de aannemer en de ploeg.
+
+00:01:42.568 --> 00:01:48.021
+Zes bronnen zijn verkend: het planbord met 318 projecten, de mails,
+
+00:01:48.071 --> 00:01:54.049
+het logboek van het prototype, de ploeggegevens, een marktverkenning en gesprekken.
+
+00:01:54.219 --> 00:01:58.534
+Ze vullen elkaar aan, en ze controleren elkaar: wat het planbord zegt,
+
+00:01:58.584 --> 00:02:02.310
+is naast het logboek en de gesprekken met de afdeling gelegd.
+
+00:02:02.480 --> 00:02:07.379
+Wat ontbreekt: hoe vaak een datum echt verschuift, hoe lang een opdracht
+
+00:02:07.429 --> 00:02:12.104
+onderweg is, en hoe vaak een dubbele boeking pas op de bouw blijkt.
+
+00:02:14.254 --> 00:02:17.098
+De data is beoordeeld op zes dimensies.
+
+00:02:17.268 --> 00:02:21.272
+Bron, veiligheid, tijdigheid en actie: onvoldoende.
+
+00:02:21.442 --> 00:02:24.704
+Consistentie en nauwkeurigheid: matig.
+
+00:02:24.874 --> 00:02:27.067
+Ook dit onderzoek heeft grenzen.
+
+00:02:27.237 --> 00:02:30.891
+Het is oude data, het logboek is gevuld tijdens het testen,
+
+00:02:30.941 --> 00:02:34.678
+en wat nooit is vastgelegd, kun je ook niet meten.
+
+00:02:34.848 --> 00:02:40.014
+Daarom is er alleen met totalen gewerkt, op een lokale kopie, zonder namen.
+
+00:02:42.064 --> 00:02:47.694
+Dan de analyse. AI schreef de zoekopdrachten, en draaide ze op de database.
+
+00:02:47.864 --> 00:02:51.349
+Eerste bevinding: bij 96 procent van de projecten is
+
+00:02:51.399 --> 00:02:54.933
+niet terug te vinden waar de opdracht vandaan kwam.
+
+00:02:55.103 --> 00:02:58.133
+De bron raakt kwijt bij het overtypen.
+
+00:02:58.303 --> 00:03:02.353
+Tweede: het hele overzicht zit in het hoofd van één persoon.
+
+00:03:02.523 --> 00:03:07.732
+Derde: 87 keer staat dezelfde ploeg op twee projecten tegelijk.
+
+00:03:07.782 --> 00:03:10.290
+En Excel waarschuwt niet.
+
+00:03:10.460 --> 00:03:16.182
+Vierde: de tien grootste aannemers leveren samen bijna de helft van alle projecten.
+
+00:03:16.352 --> 00:03:19.762
+Dat is meteen een kans: krijg die tien goed in de app,
+
+00:03:19.812 --> 00:03:23.143
+en bijna de helft van de opdrachten komt netjes binnen.
+
+00:03:25.393 --> 00:03:28.933
+Maar een uitkomst van AI is nog geen bevinding.
+
+00:03:29.103 --> 00:03:32.466
+Elke uitkomst die de conclusie bepaalt, is opnieuw geteld,
+
+00:03:32.516 --> 00:03:36.034
+uitgesplitst, en naast de praktijk gelegd.
+
+00:03:36.204 --> 00:03:41.276
+Twee bleven overeind: de ontbrekende bron, en de tien aannemers.
+
+00:03:41.446 --> 00:03:46.377
+Eén werd genuanceerd. Van de 101 projecten zonder ploeg
+
+00:03:46.427 --> 00:03:51.952
+waren er 67 gewoon nog niet aan de beurt. Het echte gat: 34.
+
+00:03:52.122 --> 00:03:54.130
+En twee werden verworpen.
+
+00:03:54.300 --> 00:03:58.882
+De 40 verschuivingen uit het projectplan bleken uit testdata te komen.
+
+00:03:58.932 --> 00:04:01.416
+Daarom komt er een echte nulmeting.
+
+00:04:01.586 --> 00:04:06.798
+En AI las het en-teken in een ploegnaam als twee ploegen. Een echte fout.
+
+00:04:06.968 --> 00:04:11.344
+AI is goed in tellen. Maar het weet niet hoe de afdeling werkt.
+
+00:04:13.694 --> 00:04:17.188
+Daarna zijn drie realistische routes uitgewerkt.
+
+00:04:17.358 --> 00:04:22.848
+A: in één keer overstappen, zodra Code for Good de app oplevert.
+
+00:04:23.018 --> 00:04:27.879
+B: gefaseerd. Het prototype gaat nu al op een server van ICT,
+
+00:04:27.929 --> 00:04:33.106
+de planners schonen vanaf januari de data op, en daarna volgt de overstap.
+
+00:04:33.276 --> 00:04:36.221
+C: een bestaand planningspakket kopen.
+
+00:04:36.271 --> 00:04:42.436
+Maar geen enkel pakket leest mails of uittrekstaten in. Het overtypen blijft.
+
+00:04:44.586 --> 00:04:49.055
+De routes zijn vergeleken op zes criteria, met een weging.
+
+00:04:49.225 --> 00:04:52.254
+Aansluiting op het werkproces weegt het zwaarst.
+
+00:04:52.424 --> 00:04:59.308
+Route B scoort 46 van de 55 punten. A 37, C 28.
+
+00:04:59.478 --> 00:05:05.479
+Toeval van de weging? Alle 4.095 mogelijke wegingen zijn doorgerekend.
+
+00:05:05.649 --> 00:05:08.400
+B wint er 94 procent van.
+
+00:05:08.570 --> 00:05:12.282
+B verliest alleen als kosten zwaarder wegen dan snel effect,
+
+00:05:12.332 --> 00:05:15.175
+risico en datakwaliteit samen.
+
+00:05:15.345 --> 00:05:17.048
+Voor de planners kost B wel wat:
+
+00:05:17.098 --> 00:05:21.950
+naar schatting 20 uur extra werk, en de data gaat twee keer over.
+
+00:05:22.520 --> 00:05:26.766
+Daar staat tegenover dat de knelpunten al vanaf januari worden aangepakt,
+
+00:05:26.816 --> 00:05:31.308
+en dat de opdrachtgever echte cijfers krijgt in plaats van een schatting.
+
+00:05:31.478 --> 00:05:33.901
+De voorkeur is dus route B.
+
+00:05:33.951 --> 00:05:38.037
+Het projectplan wordt daarop bijgesteld; de einddatum blijft staan.
+
+00:05:40.187 --> 00:05:42.055
+Of het werkt, moet je kunnen zien.
+
+00:05:42.225 --> 00:05:44.790
+Zes meetpunten, elke maand gemeten.
+
+00:05:44.960 --> 00:05:47.522
+Bijvoorbeeld: is een project compleet,
+
+00:05:47.572 --> 00:05:53.376
+met datum en ploeg? Nu 67 procent. Het doel: 95.
+
+00:05:53.546 --> 00:05:56.712
+Zakt dat op 12 februari onder de 85,
+
+00:05:56.762 --> 00:06:00.198
+dan volgt een extra opschoonsessie met de planners.
+
+00:06:00.368 --> 00:06:04.997
+En is de definitieve app later klaar, dan blijft het prototype draaien,
+
+00:06:05.047 --> 00:06:08.784
+en beslist de opdrachtgever over een nieuwe datum.
+
+00:06:08.954 --> 00:06:13.711
+De projectleider meet, de planner controleert, en de opdrachtgever besluit.
+
+00:06:13.761 --> 00:06:17.510
+Op elk afstemmingsmoment, tot en met 30 april.
+
+00:06:19.660 --> 00:06:21.249
+En de AI zelf?
+
+00:06:21.419 --> 00:06:24.097
+Claude schreef en draaide de zoekopdrachten,
+
+00:06:24.147 --> 00:06:28.071
+zocht patronen, en hielp met figuren en structuur.
+
+00:06:28.241 --> 00:06:32.710
+De route, de scores en het eindoordeel komen niet van AI.
+
+00:06:33.180 --> 00:06:36.952
+Zonder controle was testdata gebruikt als echte meting.
+
+00:06:37.122 --> 00:06:41.591
+Met controle ligt er een route die past bij de data: gefaseerd, en meetbaar.
