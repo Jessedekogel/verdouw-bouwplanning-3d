@@ -99,179 +99,179 @@ Consistentie en nauwkeurigheid: matig.
 00:02:24.874 --> 00:02:27.067
 Ook dit onderzoek heeft grenzen.
 
-00:02:27.237 --> 00:02:30.891
-Het is oude data, het logboek is gevuld tijdens het testen,
+00:02:27.237 --> 00:02:32.293
+De stand van het planbord is oud, maar de werkwijze is dezelfde als nu. Het logboek
 
-00:02:30.941 --> 00:02:34.678
-en wat nooit is vastgelegd, kun je ook niet meten.
+00:02:32.343 --> 00:02:37.325
+is gevuld tijdens het testen, en wat nooit is vastgelegd, kun je ook niet meten.
 
-00:02:34.848 --> 00:02:40.014
+00:02:37.495 --> 00:02:42.661
 Daarom is er alleen met totalen gewerkt, op een lokale kopie, zonder namen.
 
-00:02:42.064 --> 00:02:47.694
+00:02:44.711 --> 00:02:50.341
 Dan de analyse. AI schreef de zoekopdrachten, en draaide ze op de database.
 
-00:02:47.864 --> 00:02:51.349
+00:02:50.511 --> 00:02:53.995
 Eerste bevinding: bij 96 procent van de projecten is
 
-00:02:51.399 --> 00:02:54.933
+00:02:54.046 --> 00:02:57.580
 niet terug te vinden waar de opdracht vandaan kwam.
 
-00:02:55.103 --> 00:02:58.133
+00:02:57.750 --> 00:03:00.780
 De bron raakt kwijt bij het overtypen.
 
-00:02:58.303 --> 00:03:02.353
+00:03:00.950 --> 00:03:05.001
 Tweede: het hele overzicht zit in het hoofd van één persoon.
 
-00:03:02.523 --> 00:03:07.732
+00:03:05.171 --> 00:03:10.380
 Derde: 87 keer staat dezelfde ploeg op twee projecten tegelijk.
 
-00:03:07.782 --> 00:03:10.290
+00:03:10.430 --> 00:03:12.937
 En Excel waarschuwt niet.
 
-00:03:10.460 --> 00:03:16.182
+00:03:13.107 --> 00:03:18.829
 Vierde: de tien grootste aannemers leveren samen bijna de helft van alle projecten.
 
-00:03:16.352 --> 00:03:19.762
+00:03:18.999 --> 00:03:22.409
 Dat is meteen een kans: krijg die tien goed in de app,
 
-00:03:19.812 --> 00:03:23.143
+00:03:22.459 --> 00:03:25.790
 en bijna de helft van de opdrachten komt netjes binnen.
 
-00:03:25.393 --> 00:03:28.933
+00:03:28.040 --> 00:03:31.581
 Maar een uitkomst van AI is nog geen bevinding.
 
-00:03:29.103 --> 00:03:32.466
+00:03:31.751 --> 00:03:35.114
 Elke uitkomst die de conclusie bepaalt, is opnieuw geteld,
 
-00:03:32.516 --> 00:03:36.034
+00:03:35.164 --> 00:03:38.681
 uitgesplitst, en naast de praktijk gelegd.
 
-00:03:36.204 --> 00:03:41.276
+00:03:38.851 --> 00:03:43.923
 Twee bleven overeind: de ontbrekende bron, en de tien aannemers.
 
-00:03:41.446 --> 00:03:46.377
+00:03:44.093 --> 00:03:49.024
 Eén werd genuanceerd. Van de 101 projecten zonder ploeg
 
-00:03:46.427 --> 00:03:51.952
+00:03:49.074 --> 00:03:54.599
 waren er 67 gewoon nog niet aan de beurt. Het echte gat: 34.
 
-00:03:52.122 --> 00:03:54.130
+00:03:54.769 --> 00:03:56.777
 En twee werden verworpen.
 
-00:03:54.300 --> 00:03:58.882
+00:03:56.947 --> 00:04:01.495
 De 40 verschuivingen uit het projectplan bleken uit testdata te komen.
 
-00:03:58.932 --> 00:04:01.416
-Daarom komt er een echte nulmeting.
+00:04:01.545 --> 00:04:05.735
+Daarom meet route B de echte verschuivingen vanaf januari.
 
-00:04:01.586 --> 00:04:06.798
+00:04:05.905 --> 00:04:11.117
 En AI las het en-teken in een ploegnaam als twee ploegen. Een echte fout.
 
-00:04:06.968 --> 00:04:11.344
+00:04:11.287 --> 00:04:15.663
 AI is goed in tellen. Maar het weet niet hoe de afdeling werkt.
 
-00:04:13.694 --> 00:04:17.188
+00:04:18.013 --> 00:04:21.507
 Daarna zijn drie realistische routes uitgewerkt.
 
-00:04:17.358 --> 00:04:22.848
-A: in één keer overstappen, zodra Code for Good de app oplevert.
+00:04:21.677 --> 00:04:26.238
+A: in één keer overstappen, zodra de definitieve app klaar is.
 
-00:04:23.018 --> 00:04:27.879
+00:04:26.408 --> 00:04:31.269
 B: gefaseerd. Het prototype gaat nu al op een server van ICT,
 
-00:04:27.929 --> 00:04:33.106
+00:04:31.319 --> 00:04:36.497
 de planners schonen vanaf januari de data op, en daarna volgt de overstap.
 
-00:04:33.276 --> 00:04:36.221
+00:04:36.667 --> 00:04:39.612
 C: een bestaand planningspakket kopen.
 
-00:04:36.271 --> 00:04:42.436
+00:04:39.662 --> 00:04:45.826
 Maar geen enkel pakket leest mails of uittrekstaten in. Het overtypen blijft.
 
-00:04:44.586 --> 00:04:49.055
+00:04:47.976 --> 00:04:52.445
 De routes zijn vergeleken op zes criteria, met een weging.
 
-00:04:49.225 --> 00:04:52.254
+00:04:52.615 --> 00:04:55.644
 Aansluiting op het werkproces weegt het zwaarst.
 
-00:04:52.424 --> 00:04:59.308
+00:04:55.814 --> 00:05:02.698
 Route B scoort 46 van de 55 punten. A 37, C 28.
 
-00:04:59.478 --> 00:05:05.479
+00:05:02.868 --> 00:05:08.869
 Toeval van de weging? Alle 4.095 mogelijke wegingen zijn doorgerekend.
 
-00:05:05.649 --> 00:05:08.400
+00:05:09.039 --> 00:05:11.790
 B wint er 94 procent van.
 
-00:05:08.570 --> 00:05:12.282
+00:05:11.960 --> 00:05:15.672
 B verliest alleen als kosten zwaarder wegen dan snel effect,
 
-00:05:12.332 --> 00:05:15.175
+00:05:15.722 --> 00:05:18.565
 risico en datakwaliteit samen.
 
-00:05:15.345 --> 00:05:17.048
+00:05:18.735 --> 00:05:20.438
 Voor de planners kost B wel wat:
 
-00:05:17.098 --> 00:05:21.950
+00:05:20.488 --> 00:05:25.340
 naar schatting 20 uur extra werk, en de data gaat twee keer over.
 
-00:05:22.520 --> 00:05:26.766
+00:05:25.910 --> 00:05:30.156
 Daar staat tegenover dat de knelpunten al vanaf januari worden aangepakt,
 
-00:05:26.816 --> 00:05:31.308
+00:05:30.206 --> 00:05:34.698
 en dat de opdrachtgever echte cijfers krijgt in plaats van een schatting.
 
-00:05:31.478 --> 00:05:33.901
+00:05:34.868 --> 00:05:37.291
 De voorkeur is dus route B.
 
-00:05:33.951 --> 00:05:38.037
+00:05:37.341 --> 00:05:41.427
 Het projectplan wordt daarop bijgesteld; de einddatum blijft staan.
 
-00:05:40.187 --> 00:05:42.055
+00:05:43.577 --> 00:05:45.445
 Of het werkt, moet je kunnen zien.
 
-00:05:42.225 --> 00:05:44.790
+00:05:45.615 --> 00:05:48.180
 Zes meetpunten, elke maand gemeten.
 
-00:05:44.960 --> 00:05:47.522
+00:05:48.350 --> 00:05:50.912
 Bijvoorbeeld: is een project compleet,
 
-00:05:47.572 --> 00:05:53.376
+00:05:50.962 --> 00:05:56.766
 met datum en ploeg? Nu 67 procent. Het doel: 95.
 
-00:05:53.546 --> 00:05:56.712
+00:05:56.936 --> 00:06:00.102
 Zakt dat op 12 februari onder de 85,
 
-00:05:56.762 --> 00:06:00.198
+00:06:00.152 --> 00:06:03.588
 dan volgt een extra opschoonsessie met de planners.
 
-00:06:00.368 --> 00:06:04.997
+00:06:03.758 --> 00:06:08.387
 En is de definitieve app later klaar, dan blijft het prototype draaien,
 
-00:06:05.047 --> 00:06:08.784
+00:06:08.437 --> 00:06:12.174
 en beslist de opdrachtgever over een nieuwe datum.
 
-00:06:08.954 --> 00:06:13.711
+00:06:12.344 --> 00:06:17.101
 De projectleider meet, de planner controleert, en de opdrachtgever besluit.
 
-00:06:13.761 --> 00:06:17.510
+00:06:17.151 --> 00:06:20.900
 Op elk afstemmingsmoment, tot en met 30 april.
 
-00:06:19.660 --> 00:06:21.249
+00:06:23.050 --> 00:06:24.640
 En de AI zelf?
 
-00:06:21.419 --> 00:06:24.097
+00:06:24.810 --> 00:06:27.488
 Claude schreef en draaide de zoekopdrachten,
 
-00:06:24.147 --> 00:06:28.071
+00:06:27.538 --> 00:06:31.461
 zocht patronen, en hielp met figuren en structuur.
 
-00:06:28.241 --> 00:06:32.710
+00:06:31.631 --> 00:06:36.100
 De route, de scores en het eindoordeel komen niet van AI.
 
-00:06:33.180 --> 00:06:36.952
+00:06:36.570 --> 00:06:40.342
 Zonder controle was testdata gebruikt als echte meting.
 
-00:06:37.122 --> 00:06:41.591
+00:06:40.512 --> 00:06:44.981
 Met controle ligt er een route die past bij de data: gefaseerd, en meetbaar.
